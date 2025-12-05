@@ -1,0 +1,236 @@
+/* Simple attractive styling for AI Image Classifier */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background: #f6f8fa;
+}
+
+.topnav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background: linear-gradient(90deg, #0f172a, #0b3d91);
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(2,6,23,0.12);
+    margin-bottom: 18px;
+}
+
+.topnav .nav-left {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.topnav .nav-right {
+    display: flex;
+    gap: 12px;
+}
+
+.topnav .nav-link {
+    color: rgba(255,255,255,0.95);
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background 0.18s, transform 0.12s;
+}
+
+.topnav .nav-link:hover {
+    background: rgba(255,255,255,0.06);
+    transform: translateY(-1px);
+}
+
+/* Home hero background and typewriter animation */
+.home-section {
+    position: relative;
+    min-height: 100vh; /* full-screen */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-size: cover;
+    background-position: center center;
+    background-image: url('home_image.jpg');
+}
+.home-section .hero-overlay { max-width: 1100px; margin: 0 auto; padding: 48px 24px; background: rgba(0,0,0,0.5) }
+.typewriter {
+    font-size: 2.4rem;
+    font-weight: 800;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: .15em solid rgba(255,255,255,0.75);
+    /* keep collapsed by default; animate on hover of the home-section */
+    width: 0ch;
+    display: inline-block;
+}
+
+@keyframes typing { from { width: 0ch } to { width: 30ch } }
+@keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: rgba(255,255,255,0.75) } }
+
+/* trigger typing when user hovers the home background */
+.home-section:hover .typewriter {
+    animation: typing 2.8s steps(30, end) 1 forwards, blink-caret .7s step-end infinite;
+}
+.hero-sub { color: rgba(255,255,255,0.9); margin-top: 8px; font-size: 1.05rem }
+.hero-ctas { margin-top: 18px; display:flex; gap:12px }
+.btn-primary { background:#1565c0; color:#ffffff; padding:10px 16px; border-radius:8px; text-decoration:none; transition: transform 0.1s ease, filter 0.2s ease }
+.btn-secondary { background:#ffffff; color:#1565c0; padding:10px 16px; border-radius:8px; text-decoration:none; transition: transform 0.1s ease, filter 0.2s ease }
+.btn-primary:hover, .btn-secondary:hover { transform: translateY(-1px); filter: brightness(1.06) }
+
+/* Prediction card and progress styling */
+.prediction-card { padding:16px; border-radius:10px; background: linear-gradient(180deg,#ffffff,#f2fbff); border-left:6px solid #0077ff; margin-bottom:12px }
+
+
+.app-box {
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0px 6px 18px rgba(2,6,23,0.06);
+    margin-bottom: 16px;
+}
+
+.image-container {
+    text-align: center;
+    margin-top: 14px;
+}
+
+.prediction-box {
+    padding: 12px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, #ffffff, #f8fbff);
+    border: 1px solid #e6eefc;
+    margin-bottom: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+    .topnav { flex-direction: column; gap: 8px; align-items: flex-start }
+}
+/* Navbar container */
+.nav-left {
+    color: white;
+    background-color: #0077ff; /* Navbar left section color */
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Navbar buttons */
+.nav-button {
+    background-color: #09212d;  /* Button background color */
+    color: rgb(165, 37, 37);                /* Button text color */
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-button:hover {
+    background-color: #005f99;
+    color: #cd1818;
+}
+/* ===== NAVBAR STYLING ===== */
+.navbar {
+    background-color: #0077ff;   /* Navbar color */
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.nav-btn {
+    background: white;
+    color: #0077ff;
+    padding: 8px 20px;
+    border-radius: 8px;
+    margin-right: 10px;
+    font-weight: 600;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #e6f0ff;
+    border-color: #005fcc;
+}
+
+/* Active page highlight */
+.active-btn {
+    background: #ffebf0;
+    border-color: #ff6b81;
+    color: #ff6b81;
+}
+
+
+/* ===== HOME PAGE BACKGROUND SECTION ===== */
+.home-section {
+    background-image: url("home_image.jpg"); /* background image for home */
+    background-size: cover;
+    background-position: center;
+    /* make the home background fill the viewport */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0; /* inner overlay will supply padding */
+    border-radius: 0; /* full-bleed look */
+    color: white;
+    text-align: center;
+    margin-bottom: 0;
+    box-shadow: none;
+}
+
+.home-section .hero-overlay {
+    background: rgba(0,0,0,0.5); /* dark overlay */
+    width: 100%;
+    padding: 80px 18px;
+    box-sizing: border-box;
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: 800;
+}
+
+.hero-sub {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+/* Buttons in hero section */
+.btn-primary {
+    background: #1565c0;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-right: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.1s ease, filter 0.2s ease;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+}
+
+.btn-secondary {
+    background: #ffffff;
+    color: #1565c0;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-right: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.1s ease, filter 0.2s ease;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-1px);
+    filter: brightness(0.95);
+}
+
+

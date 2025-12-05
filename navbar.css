@@ -1,0 +1,76 @@
+/* Navbar — simple dark blue, sticky, full-width */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: #0d47a1;
+  color: #ffffff;
+}
+
+.topnav .nav-left {
+  font-weight: 700;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.logo {
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+/* center links while keeping brand left and hamburger right */
+.topnav .nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.topnav .nav-right {
+  margin-left: auto;
+}
+
+.topnav .nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: background 0.15s ease;
+  font-weight: 600;
+}
+
+.topnav .nav-link:hover {
+  background: #1565c0;
+  transform: translateY(-1px);
+}
+
+.topnav .nav-link.active {
+  background: rgba(255,255,255,0.18);
+}
+
+.hamburger {
+  color: #ffffff;
+  font-size: 20px;
+  text-decoration: none;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 780px) {
+  .topnav {
+    padding: 10px 14px;
+  }
+  .topnav .nav-center {
+    position: static;
+    transform: none;
+    gap: 14px;
+  }
+}
