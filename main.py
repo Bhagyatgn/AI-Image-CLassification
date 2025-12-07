@@ -309,13 +309,19 @@ def classifier_page():
 def about_page():
     st.title("About")
     st.write("""
-    This Image Classifier uses pre-trained ImageNet models including:
-    - EfficientNetB0  
-    - MobileNetV2  
-    - ResNet50  
+    This Image Classifier application is built using state-of-the-art deep learning models that are 
+    pre-trained on the ImageNet dataset. It supports multiple models to ensure high accuracy and 
+    reliable predictions:
 
-    It automatically chooses the best prediction or uses model averaging.
+    • EfficientNetB0 – Optimized for high accuracy with efficient architecture  
+    • MobileNetV2 – Lightweight and fast, suitable for mobile and edge devices  
+    • ResNet50 – Powerful deep residual network known for strong feature extraction  
+
+    The system selects the best prediction from all models or performs model averaging to improve 
+    overall performance. This tool demonstrates practical image classification using modern 
+    computer vision techniques.
     """)
+
 
 # -------------------------
 # MAIN APP
